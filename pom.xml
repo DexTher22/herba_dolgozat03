@@ -1,3 +1,12 @@
+<!--
+ File: pom.xml
+ Author: Magyar Márk
+ Copyright: 2026, Magyar Márk
+ Group: Szoft II/N
+ Date: 2026-12-25
+ Github: https://github.com/DexTher22/herba_dolgozat03
+ Licenc: MIT
+-->
 <project xmlns="http://maven.apache.org/POM/4.0.0" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance"
   xsi:schemaLocation="http://maven.apache.org/POM/4.0.0 http://maven.apache.org/maven-v4_0_0.xsd">
     <modelVersion>4.0.0</modelVersion>
@@ -19,6 +28,11 @@
             <groupId>org.openjfx</groupId>
             <artifactId>javafx-fxml</artifactId>
             <version>13</version>
+        </dependency>
+        <dependency>
+            <groupId>com.google.code.gson</groupId>
+            <artifactId>gson</artifactId>
+            <version>2.11.0</version>
         </dependency>
     </dependencies>
     <build>

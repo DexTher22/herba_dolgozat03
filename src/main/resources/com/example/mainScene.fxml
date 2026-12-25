@@ -1,4 +1,5 @@
 <?xml version="1.0" encoding="UTF-8"?>
+
 <!--
  File: mainScene.fxml
  Author: Magyar Márk
@@ -17,28 +18,27 @@
 <?import javafx.scene.layout.HBox?>
 <?import javafx.scene.layout.VBox?>
 
-<VBox spacing="12.0" xmlns="http://javafx.com/javafx/13.0.0" xmlns:fx="http://javafx.com/fxml/1"
-      fx:controller="com.example.MainController">
+<VBox spacing="12.0" xmlns="http://javafx.com/javafx/25" xmlns:fx="http://javafx.com/fxml/1" fx:controller="com.example.MainController">
     <padding>
-        <Insets top="16.0" right="16.0" bottom="16.0" left="16.0"/>
+        <Insets bottom="16.0" left="16.0" right="16.0" top="16.0" />
     </padding>
-    <Label text="Gyógynövények" style="-fx-font-size: 22px; -fx-font-weight: bold;"/>
+    <Label style="-fx-font-size: 22px; -fx-font-weight: bold;" text="Gyógynövények" />
     <TableView fx:id="herbTable" VBox.vgrow="ALWAYS">
         <columns>
-            <TableColumn fx:id="idColumn" text="ID" prefWidth="80.0"/>
-            <TableColumn fx:id="nameColumn" text="Név" prefWidth="400.0"/>
+            <TableColumn fx:id="idColumn" prefWidth="80.0" text="ID" />
+            <TableColumn fx:id="nameColumn" prefWidth="400.0" text="Név" />
         </columns>
         <columnResizePolicy>
-            <TableView fx:constant="CONSTRAINED_RESIZE_POLICY"/>
+            <TableView fx:constant="CONSTRAINED_RESIZE_POLICY" />
         </columnResizePolicy>
         <placeholder>
-            <Label text="Nincsenek megjeleníthető adatok."/>
+            <Label text="Nincsenek megjeleníthető adatok." />
         </placeholder>
     </TableView>
-    <Label fx:id="statusLabel" text="Adatok betöltése..."/>
+    <Label fx:id="statusLabel" text="Adatok betöltése..." />
     <HBox spacing="8.0">
-        <Button fx:id="refreshButton" text="Frissítés" onAction="#loadHerbs"/>
-        <Button text="Névjegy" onAction="#showAbout"/>
-        <Button text="Kilépés" onAction="#exit"/>
+        <Button fx:id="refreshButton" onAction="#loadHerbs" text="Frissítés" />
+        <Button onAction="#showAbout" text="Névjegy" />
+        <Button onAction="#exit" text="Kilépés" />
     </HBox>
 </VBox>
